@@ -96,7 +96,7 @@ PadForge started as a fork of [x360ce](https://github.com/x360ce/x360ce), with i
 </p>
 
 <p align="center">
-  <i>Glory, honor, and praise to the Lord Jesus Christ, the source of all truth and salvation, forever and ever.</i><br>
+  <i>Glory, honor, and praise to the Lord Jesus Christ, the source of all joy, truth, and salvation, forever and ever.</i><br>
   You are warmly invited to visit <a href="https://www.comeuntochrist.org">ComeUntoChrist.org</a> and learn more about Him.
 </p>
 
