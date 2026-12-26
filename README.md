@@ -45,7 +45,7 @@ using var ctrl = ctx.CreateController(ctx.GetProfile("xbox-360-wired")!);
 ctrl.SubmitState(new HMGamepadState { Buttons = HMButton.A });
 ```
 
-Five lines, and Windows has an Xbox 360 controller with A held down. There are more than 340 profiles to pick from, keyboards and mice included, or you clone a device you own. HIDMaestro has no kernel driver of its own, and the median press arrives in about [35&nbsp;microseconds](https://hidmaestro.org/performance.html).
+Five lines, and Windows has an Xbox 360 controller with A held down. There are more than 340 profiles to pick from, keyboards and mice included, or you clone a device you own. HIDMaestro has no kernel driver of its own, and the median press arrives in about [82&nbsp;microseconds](https://hidmaestro.org/performance.html).
 
 <a href="https://hidmaestro.org/"><img src="assets/twelve-controllers.webp" width="100%" alt="Twelve virtual controllers in three rows: PlayStation, Xbox and Nintendo pads in black, white, pink, blue, green, yellow and purple"></a>
 
