@@ -35,7 +35,7 @@ PadForge knows more than 2,700 devices by name, runs up to 16 virtual controller
 
 ### Virtual controllers with real identity.
 
-DirectInput, XInput, SDL3, browsers and Windows.Gaming.Input all read the same device, down to its name, its report descriptor and its bus.
+DirectInput, XInput, SDL3, browsers and Windows.Gaming.Input all read the same device, down to its name, its report descriptor and its&nbsp;bus.
 
 ```csharp
 using var ctx = new HMContext();
@@ -45,7 +45,7 @@ using var ctrl = ctx.CreateController(ctx.GetProfile("xbox-360-wired")!);
 ctrl.SubmitState(new HMGamepadState { Buttons = HMButton.A });
 ```
 
-Five lines, and Windows has an Xbox 360 controller with A held down. There are more than 340 profiles to pick from, keyboards and mice included, or you clone a device you own. HIDMaestro has no kernel driver of its own, and the median press arrives in about [35 microseconds](https://hidmaestro.org/performance.html).
+Five lines, and Windows has an Xbox 360 controller with A held down. There are more than 340 profiles to pick from, keyboards and mice included, or you clone a device you own. HIDMaestro has no kernel driver of its own, and the median press arrives in about [35&nbsp;microseconds](https://hidmaestro.org/performance.html).
 
 <a href="https://hidmaestro.org/"><img src="assets/twelve-controllers.webp" width="100%" alt="Twelve virtual controllers in three rows: PlayStation, Xbox and Nintendo pads in black, white, pink, blue, green, yellow and purple"></a>
 
@@ -75,10 +75,10 @@ Some of what HIDMaestro does is hard to find written down anywhere. These came o
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/releases-phone.svg">
-  <img src="assets/releases.svg" width="100%" alt="Every dot is a release: a timeline of 2026. PadForge stands above the line with 61 releases, from 1.0 on February 23 to 7.0 on December 25. HIDMaestro hangs below it with 106, 32 of them in one week of April.">
+  <img src="assets/releases.svg" width="100%" alt="Every dot is a release, from February 2026 on. PadForge stands above the line with 61 releases, from 1.0 on February 23 to 7.0 on December 25. HIDMaestro hangs below it with 106, 32 of them in one week of April.">
 </picture>
 
-PadForge began on February&nbsp;22, 2026 as a fork of [x360ce](https://github.com/x360ce/x360ce). HIDMaestro began five weeks later, from nothing. The newest releases are orange.
+PadForge started as a fork of [x360ce](https://github.com/x360ce/x360ce), with its first commit on February&nbsp;22, 2026. HIDMaestro started five weeks later, from nothing. The newest releases are orange.
 
 ## Also mine
 

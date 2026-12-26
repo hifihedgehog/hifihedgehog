@@ -73,7 +73,8 @@ def svg(w, h, title, body):
 
 def numbers(data, phone):
     total = sum(len(v) for v in data["releases"].values())
-    cells = [(f"{data['downloads'] // 1000},000+", "downloads"), (f"{total}", "releases in 2026"),
+    newest = max(day for rows in data["releases"].values() for _, day in rows)
+    cells = [(f"{data['downloads'] // 1000},000+", "downloads"), (f"{total}", "releases in 2026" if newest < "2027" else "releases since 2026"),
              (f"{data['adopters']}", "projects on HIDMaestro"), ("1", "maintainer")]
     title = ", ".join(f"{a} {b}" for a, b in cells)
     w, h, size = (400, 254, 46) if phone else (846, 180, 56)
@@ -167,8 +168,9 @@ def timeline(data, phone):
         body.append(text(pad, deep - 23, "HIDMaestro", name, TEXT_1, 600, "start", DISPLAY, -.3))
         body.append(text(pad, deep, f"{n_down} releases", small, TEXT_3))
         body.append(text(w - pad, deep, "Every dot is a release.", 40, TEXT_1, 600, "end", DISPLAY, -1.4))
-    title = (f"Every dot is a release: a timeline of 2026. PadForge stands above the line with {n_up} releases, "
-             f"from 1.0 on February 23 to {up[-1][0][:3]} on {dt.date.fromisoformat(newest):%B} {dt.date.fromisoformat(newest).day}. "
+    newest_version = up[-1][0].removesuffix(".0")
+    title = (f"Every dot is a release, from February 2026 on. PadForge stands above the line with {n_up} releases, "
+             f"from 1.0 on February 23 to {newest_version} on {dt.date.fromisoformat(newest):%B} {dt.date.fromisoformat(newest).day}. "
              f"HIDMaestro hangs below it with {n_down}, {count} of them in one week of {a:%B}.")
     return svg(w, round(h, 1), title, body), title
 
